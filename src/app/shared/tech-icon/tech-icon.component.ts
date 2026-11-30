@@ -31,7 +31,8 @@ export class TechIconComponent {
   private readonly theme = inject(ThemeService);
   readonly name = input.required<string>();
 
-  readonly icon = computed(() => TECH_ICONS[this.name()]);
+  // Con versión ("PHP 8.3", "Laravel 13") se usa el logo de la tecnología.
+  readonly icon = computed(() => TECH_ICONS[this.name()] ?? TECH_ICONS[this.name().replace(/ [\d.]+$/, '')]);
   readonly color = computed(() => {
     const icon = this.icon();
     if (!icon) {

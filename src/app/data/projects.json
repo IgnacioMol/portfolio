@@ -11,9 +11,13 @@
       "es": "Patrones orbitales (TFG)",
       "en": "Orbital patterns (thesis)"
     },
+    "category": {
+      "es": "Trabajo Fin de Grado · Ingeniería Multimedia",
+      "en": "Final Degree Project · Multimedia Engineering"
+    },
     "context": {
-      "es": "Trabajo Fin de Grado",
-      "en": "Final Degree Project"
+      "es": "Trabajo Fin de Grado del Grado en Ingeniería Multimedia (ETSE · Universitat de València)",
+      "en": "Final Degree Project, Multimedia Engineering degree (ETSE · Universitat de València)"
     },
     "role": {
       "es": "Diseño y desarrollo completo (proyecto individual)",
@@ -30,11 +34,191 @@
     "description": {
       "es": [
         "Aplicación web desarrollada como Trabajo Fin de Grado para crear composiciones artísticas a partir de patrones orbitales. El dibujo surge de la interferencia entre dos puntos que orbitan de forma independiente alrededor del mismo centro, y da lugar a figuras parecidas al string art y a las curvas de Lissajous.",
-        "Diseñé y desarrollé la aplicación desde cero: la interfaz y el panel de control con componentes standalone de Angular, el motor de dibujo en tiempo real con p5.js y la gestión del estado con RxJS. El objetivo era ofrecer una experiencia creativa e intuitiva, en la que cualquier persona pueda experimentar con los parámetros y ver el resultado al instante."
+        "La idea surgió al ver cómo el movimiento de los planetas dibuja figuras geométricas, como los cinco pétalos que traza Venus. Busqué una herramienta para explorarlo y solo encontré dos extremos: aplicaciones matemáticas sin orientación artística o entornos que exigen programar.",
+        "Diseñé y desarrollé la aplicación desde cero: la interfaz y el panel de control con componentes standalone de Angular, el motor de dibujo en tiempo real con p5.js y la gestión del estado con RxJS. El objetivo era ofrecer una experiencia creativa e intuitiva, en la que cualquier persona pueda experimentar con los parámetros y ver el resultado al instante. El TFG tenía además un objetivo formativo: aprender Angular partiendo de un nivel inicial bajo."
       ],
       "en": [
         "Web application built as my Final Degree Project to create artistic compositions from orbital patterns. The drawing emerges from the interference between two points orbiting the same centre independently, producing figures similar to string art and Lissajous curves.",
-        "I designed and built the application from scratch: the interface and control panel with Angular standalone components, the real-time drawing engine with p5.js and state management with RxJS. The goal was a creative and intuitive experience where anyone can play with the parameters and see the result instantly."
+        "The idea came from seeing how planetary motion draws geometric figures, like the five petals traced by Venus. I looked for a tool to explore it and only found two extremes: maths applications with no artistic focus, or environments that require programming.",
+        "I designed and built the application from scratch: the interface and control panel with Angular standalone components, the real-time drawing engine with p5.js and state management with RxJS. The goal was a creative and intuitive experience where anyone can play with the parameters and see the result instantly. The project also had a learning goal: picking up Angular starting from a low initial level."
+      ]
+    },
+    "startingPoint": {
+      "intro": {
+        "es": "Antes de diseñar nada analicé las herramientas que ya existían para dibujar este tipo de curvas. Ninguna combinaba una interfaz accesible con un enfoque artístico.",
+        "en": "Before designing anything, I analysed the existing tools for drawing this kind of curve. None combined an accessible interface with an artistic focus."
+      },
+      "findings": {
+        "es": [
+          {
+            "title": "Desmos",
+            "problem": "Representa funciones en tiempo real con deslizadores, pero está pensado para la enseñanza y no permite trabajar la estética del resultado.",
+            "solution": "Enfoque artístico: color, opacidad, grosor de trazo y composición."
+          },
+          {
+            "title": "GeoGebra",
+            "problem": "Une geometría, álgebra y cálculo, pero la interacción pasa por introducir ecuaciones.",
+            "solution": "Deslizadores en lugar de ecuaciones: no hace falta saber matemáticas."
+          },
+          {
+            "title": "Processing",
+            "problem": "Da toda la libertad creativa, pero exige programar tanto la lógica como el dibujo.",
+            "solution": "Sin escribir código: todo se controla desde un panel."
+          },
+          {
+            "title": "Interfaces técnicas",
+            "problem": "Una cuadrícula cartesiana con paneles de expresiones, o un editor de código con una ventana de ejecución.",
+            "solution": "Solo el lienzo y los controles esenciales, en una web sin instalación."
+          }
+        ],
+        "en": [
+          {
+            "title": "Desmos",
+            "problem": "Plots functions in real time with sliders, but it is built for teaching and offers no control over how the result looks.",
+            "solution": "An artistic focus: colour, opacity, stroke width and composition."
+          },
+          {
+            "title": "GeoGebra",
+            "problem": "Brings geometry, algebra and calculus together, but interaction relies on typing equations.",
+            "solution": "Sliders instead of equations: no maths knowledge needed."
+          },
+          {
+            "title": "Processing",
+            "problem": "Offers full creative freedom, but you have to program both the logic and the drawing.",
+            "solution": "No code at all: everything is controlled from a panel."
+          },
+          {
+            "title": "Technical interfaces",
+            "problem": "A Cartesian grid with expression panels, or a code editor with an output window.",
+            "solution": "Just the canvas and the essential controls, in a website with nothing to install."
+          }
+        ]
+      },
+      "outro": {
+        "es": "De ese análisis salieron los criterios de la propuesta: enfoque artístico, accesible sin programar, interactiva en tiempo real, en la web y orientada a experimentar.",
+        "en": "That analysis set the criteria for the proposal: an artistic focus, usable without programming, interactive in real time, on the web and built for experimentation."
+      }
+    },
+    "comparisonsTitle": {
+      "es": "Del diseño al resultado",
+      "en": "From design to result"
+    },
+    "comparisons": [
+      {
+        "src": "images/projects/epicycloid/mockup-vista-principal.webp",
+        "alt": {
+          "es": "Comparativa de la vista principal: a la izquierda el mockup de Figma y a la derecha la aplicación final, las dos con el lienzo y las dos órbitas a la izquierda y el panel de control a la derecha.",
+          "en": "Main view comparison: the Figma mockup on the left and the final application on the right, both with the canvas and the two orbits on the left and the control panel on the right."
+        },
+        "caption": {
+          "es": "Vista principal: el mockup de Figma a la izquierda y la aplicación final a la derecha.",
+          "en": "Main view: the Figma mockup on the left and the final application on the right."
+        },
+        "width": 2400,
+        "height": 873,
+        "variants": [
+          720,
+          1280
+        ]
+      },
+      {
+        "src": "images/projects/epicycloid/mockup-tutorial.webp",
+        "alt": {
+          "es": "Comparativa de la guía de inicio rápido: el mockup muestra todos los apartados en una columna larga; la versión final los reparte en una ventana con desplazamiento, con la casilla «No volver a mostrar» y el botón «¡Empezar!».",
+          "en": "Quick-start guide comparison: the mockup shows every section in one long column; the final version places them in a scrolling dialog, with a “Don’t show again” checkbox and a “Get started!” button."
+        },
+        "caption": {
+          "es": "Guía de inicio rápido: en la versión final, en una ventana con desplazamiento y la opción de no volver a mostrarla.",
+          "en": "Quick-start guide: in the final version, a scrolling dialog with the option not to show it again."
+        },
+        "width": 1400,
+        "height": 1065,
+        "variants": [
+          720
+        ]
+      },
+      {
+        "src": "images/projects/epicycloid/mockup-exportar.webp",
+        "alt": {
+          "es": "Comparativa del diálogo de exportación: mockup y versión final con la misma estructura, vista previa a la izquierda y opciones de fondo, zoom, resolución (1×, 2×, 4×) y elementos visibles a la derecha.",
+          "en": "Export dialog comparison: mockup and final version share the same structure, a preview on the left and options for background, zoom, resolution (1×, 2×, 4×) and visible elements on the right."
+        },
+        "caption": {
+          "es": "Diálogo de exportación: la versión final mantiene la estructura del diseño.",
+          "en": "Export dialog: the final version keeps the structure of the design."
+        },
+        "width": 1800,
+        "height": 902,
+        "variants": [
+          720,
+          1280
+        ]
+      }
+    ],
+    "process": {
+      "es": [
+        {
+          "title": "Estado del arte",
+          "meta": "33 h",
+          "text": "Análisis de las aplicaciones similares (ver «El punto de partida») y comparativa de tecnologías: Angular frente a React Native, Laravel y Vue.js, y p5.js frente a D3.js y Three.js."
+        },
+        {
+          "title": "Requisitos y planificación",
+          "meta": "44 h",
+          "text": "14 requisitos funcionales y 12 no funcionales, planificación ágil inspirada en Scrum, estimación de tiempos y costes, y análisis de riesgos, como la integración entre Angular y p5.js."
+        },
+        {
+          "title": "Análisis",
+          "meta": "45 h",
+          "text": "Un único actor y 14 casos de uso en cuatro bloques: configurar el patrón, controlar la animación, importar y exportar, y ajustes de la vista. Cada caso de uso está trazado con su requisito."
+        },
+        {
+          "title": "Diseño",
+          "meta": "100 h",
+          "text": "Arquitectura con un servicio central como única fuente de verdad, diagramas de clases y de secuencia, y mockups en Figma de la vista principal, el tutorial y la exportación."
+        },
+        {
+          "title": "Implementación",
+          "meta": "241 h",
+          "text": "La fase más larga. La mayor parte del tiempo se fue en integrar p5.js dentro de Angular sin perder fluidez y en optimizar el renderizado."
+        },
+        {
+          "title": "Pruebas",
+          "meta": "87 h",
+          "text": "15 pruebas funcionales, pruebas de rendimiento en dos equipos y un cuestionario de usabilidad con 38 participantes (ver «Resultados»)."
+        }
+      ],
+      "en": [
+        {
+          "title": "State of the art",
+          "meta": "33 h",
+          "text": "Analysis of similar applications (see “The starting point”) and a technology comparison: Angular against React Native, Laravel and Vue.js, and p5.js against D3.js and Three.js."
+        },
+        {
+          "title": "Requirements and planning",
+          "meta": "44 h",
+          "text": "14 functional and 12 non-functional requirements, agile planning inspired by Scrum, time and cost estimates, and a risk analysis, such as integrating p5.js into Angular."
+        },
+        {
+          "title": "Analysis",
+          "meta": "45 h",
+          "text": "A single actor and 14 use cases in four groups: configuring the pattern, controlling the animation, import and export, and view settings. Each use case is traced to its requirement."
+        },
+        {
+          "title": "Design",
+          "meta": "100 h",
+          "text": "An architecture built around a central service as the single source of truth, class and sequence diagrams, and Figma mockups of the main view, the tutorial and the export dialog."
+        },
+        {
+          "title": "Implementation",
+          "meta": "241 h",
+          "text": "The longest phase. Most of the time went into integrating p5.js into Angular without losing smoothness and into optimising the rendering."
+        },
+        {
+          "title": "Testing",
+          "meta": "87 h",
+          "text": "15 functional tests, performance tests on two machines and a usability questionnaire with 38 participants (see “Results”)."
+        }
       ]
     },
     "features": {
@@ -45,8 +229,9 @@
         "Ejemplos predefinidos y aleatorización de parámetros para inspirarse.",
         "Simulación por un número exacto de vueltas y opción de deshacer la última sesión.",
         "Zoom del lienzo sin perder calidad en el dibujo acumulado.",
-        "Exportación a PNG y exportación e importación del patrón en JSON.",
-        "Guía de inicio rápido y selector de idioma."
+        "Exportación a PNG con vista previa, fondo transparente o de color y resolución 1×, 2× o 4×.",
+        "Exportación e importación del patrón en JSON, que reconstruye el dibujo exactamente.",
+        "Guía de inicio rápido y cinco idiomas, con cambio al instante."
       ],
       "en": [
         "Two display modes: line intersection and epicycloid curve.",
@@ -55,9 +240,142 @@
         "Built-in examples and parameter randomisation for inspiration.",
         "Simulation for an exact number of turns and undo for the last session.",
         "Canvas zoom without losing quality in the accumulated drawing.",
-        "PNG export, plus pattern export and import as JSON.",
-        "Quick-start guide and language selector."
+        "PNG export with preview, transparent or coloured background and 1×, 2× or 4× resolution.",
+        "Pattern export and import as JSON, rebuilding the drawing exactly.",
+        "Quick-start guide and five languages, with instant switching."
       ]
+    },
+    "deepDive": {
+      "title": {
+        "es": "Arquitectura y decisiones técnicas",
+        "en": "Architecture and technical decisions"
+      },
+      "items": {
+        "es": [
+          "Reparto de responsabilidades: Angular gestiona toda la interfaz y p5.js solo el dibujo.",
+          "Un servicio central, PatternService, como única fuente de verdad. El panel publica los cambios y el lienzo, suscrito con RxJS, reacciona y dibuja; ninguno conoce al otro y el flujo va en un solo sentido.",
+          "Renderizado incremental: en cada fotograma solo se pinta el segmento nuevo, sobre una capa aparte, así que el coste no crece con el dibujo acumulado.",
+          "Aplicación sin zone.js: el bucle de p5.js, a 60 fotogramas por segundo, no dispara la detección de cambios de Angular.",
+          "El dibujo se guarda como datos, no como píxeles: cada reproducción es una sesión con sus parámetros y su número de fotogramas. Deshacer e importar usan la misma rutina de reconstrucción y dan exactamente el mismo resultado.",
+          "Los parámetros se bloquean durante la animación, para que cada sesión sea reproducible.",
+          "Importación de JSON con validación de la estructura antes de reconstruir nada.",
+          "Exportación desde un lienzo auxiliar en memoria que redibuja el historial a la resolución elegida. La vista previa y el archivo salen de la misma función, así que coinciden.",
+          "Traducción con un pipe impuro: al cambiar de idioma, toda la interfaz se actualiza sin recargar."
+        ],
+        "en": [
+          "Clear separation of concerns: Angular runs the whole interface and p5.js only the drawing.",
+          "A central service, PatternService, as the single source of truth. The panel publishes changes and the canvas, subscribed through RxJS, reacts and draws; neither knows about the other and data flows one way.",
+          "Incremental rendering: each frame only paints the new segment, on a separate layer, so the cost does not grow with the accumulated drawing.",
+          "Zoneless application: the p5.js loop, at 60 frames per second, does not trigger Angular change detection.",
+          "The drawing is stored as data, not pixels: each playback is a session with its parameters and frame count. Undo and import share the same rebuild routine and produce exactly the same result.",
+          "Parameters are locked while the animation runs, so every session is reproducible.",
+          "JSON import validates the structure before rebuilding anything.",
+          "Export from an in-memory auxiliary canvas that redraws the history at the chosen resolution. The preview and the file come from the same function, so they match.",
+          "Translation through an impure pipe: switching language updates the whole interface without reloading."
+        ]
+      },
+      "diagram": {
+        "src": {
+          "es": "images/projects/epicycloid/arquitectura.svg",
+          "en": "images/projects/epicycloid/arquitectura-en.svg"
+        },
+        "alt": {
+          "es": "Diagrama de arquitectura. El usuario actúa sobre el panel de control, que envía parámetros y órdenes a PatternService, la única fuente de verdad; el lienzo de p5.js recibe el estado por RxJS y dibuja. PatternService pasa el historial de líneas al diálogo de exportación de imagen, y el panel importa y exporta el patrón en JSON. I18nService traduce la interfaz a cinco idiomas. Todo es una aplicación Angular sin zone.js, publicada como build estático en Netlify.",
+          "en": "Architecture diagram. The user works on the control panel, which sends parameters and commands to PatternService, the single source of truth; the p5.js canvas receives the state through RxJS and draws. PatternService passes the line history to the image export dialog, and the panel imports and exports the pattern as JSON. I18nService translates the interface into five languages. It is all a zoneless Angular application, deployed as a static build on Netlify."
+        },
+        "caption": {
+          "es": "Arquitectura: el panel y el lienzo solo se comunican a través de PatternService.",
+          "en": "Architecture: the panel and the canvas only communicate through PatternService."
+        },
+        "width": 1200,
+        "height": 540
+      }
+    },
+    "results": {
+      "intro": {
+        "es": "Validé la aplicación con tres tipos de pruebas: funcionales, de rendimiento y de usabilidad.",
+        "en": "I validated the application with three kinds of tests: functional, performance and usability."
+      },
+      "stats": {
+        "es": [
+          {
+            "value": "15/15",
+            "label": "pruebas funcionales superadas, con todos los requisitos cubiertos"
+          },
+          {
+            "value": "57 fps",
+            "label": "estables en un portátil de gama media, con una estela densa"
+          },
+          {
+            "value": "14–18 %",
+            "label": "de CPU en ese equipo durante la animación, sin crecer con el dibujo"
+          },
+          {
+            "value": "38",
+            "label": "participantes en el cuestionario de usabilidad"
+          },
+          {
+            "value": "92 %",
+            "label": "se sintió cómodo usando la aplicación"
+          },
+          {
+            "value": "89 %",
+            "label": "la percibió fluida y sin errores"
+          },
+          {
+            "value": "84 %",
+            "label": "encontró atractivas las composiciones"
+          },
+          {
+            "value": "92 %",
+            "label": "volvería a utilizarla"
+          }
+        ],
+        "en": [
+          {
+            "value": "15/15",
+            "label": "functional tests passed, covering every requirement"
+          },
+          {
+            "value": "57 fps",
+            "label": "stable on a mid-range laptop, with a dense trail"
+          },
+          {
+            "value": "14–18%",
+            "label": "CPU on that machine while animating, not growing with the drawing"
+          },
+          {
+            "value": "38",
+            "label": "participants in the usability questionnaire"
+          },
+          {
+            "value": "92%",
+            "label": "felt comfortable using the application"
+          },
+          {
+            "value": "89%",
+            "label": "found it smooth and error-free"
+          },
+          {
+            "value": "84%",
+            "label": "found the compositions attractive"
+          },
+          {
+            "value": "92%",
+            "label": "would use it again"
+          }
+        ]
+      },
+      "notes": {
+        "es": [
+          "Planificación: 550 horas reales frente a 551 estimadas.",
+          "Lo que más margen de mejora tiene es la comprensión de los parámetros avanzados: el 61 % entendió todos con facilidad. La sugerencia más repetida fue poder acelerar el trazado. Las dos quedan como trabajo futuro."
+        ],
+        "en": [
+          "Planning: 550 actual hours against 551 estimated.",
+          "The area with most room for improvement is understanding the advanced parameters: 61% understood all of them easily. The most repeated suggestion was a way to speed up the drawing. Both are planned as future work."
+        ]
+      }
     },
     "techs": [
       "Angular",
@@ -66,7 +384,8 @@
       "RxJS",
       "Bootstrap",
       "Vitest",
-      "Netlify"
+      "Netlify",
+      "Figma"
     ],
     "cover": {
       "src": "images/projects/epicycloid/mandala.webp",
@@ -97,6 +416,50 @@
           "es": "Patrón «Flor epicicloidal» en modo curva epicicloidal, con las dos órbitas visibles.",
           "en": "“Epicycloid flower” pattern in epicycloid curve mode, with both orbits visible."
         }
+      },
+      {
+        "src": "images/projects/epicycloid/dibujo-en-curso.webp",
+        "title": {
+          "es": "Dibujo en curso",
+          "en": "Drawing in progress"
+        },
+        "alt": {
+          "es": "La aplicación dibujando en tiempo real: un disco naranja formado por miles de líneas, con el panel de control a la derecha.",
+          "en": "The application drawing in real time: an orange disc made of thousands of lines, with the control panel on the right."
+        }
+      },
+      {
+        "src": "images/projects/epicycloid/composicion-rombo.webp",
+        "title": {
+          "es": "Composición «Rombo»",
+          "en": "“Diamond” composition"
+        },
+        "alt": {
+          "es": "Composición exportada: un rombo naranja de líneas finas dentro de un anillo morado, sobre fondo negro.",
+          "en": "Exported composition: an orange diamond of fine lines inside a purple ring, on a black background."
+        }
+      },
+      {
+        "src": "images/projects/epicycloid/composicion-cinta.webp",
+        "title": {
+          "es": "Composición «Cinta»",
+          "en": "“Ribbon” composition"
+        },
+        "alt": {
+          "es": "Composición exportada: una cinta verde retorcida, formada por miles de líneas entre dos órbitas elípticas inclinadas.",
+          "en": "Exported composition: a twisted green ribbon made of thousands of lines between two tilted elliptical orbits."
+        }
+      },
+      {
+        "src": "images/projects/epicycloid/composicion-red.webp",
+        "title": {
+          "es": "Composición «Red»",
+          "en": "“Web” composition"
+        },
+        "alt": {
+          "es": "Composición exportada: una red de líneas rectas azul claro que une puntos alrededor de un círculo, como una estrella de muchas puntas.",
+          "en": "Exported composition: a light-blue web of straight lines joining points around a circle, like a many-pointed star."
+        }
       }
     ],
     "links": [
@@ -122,44 +485,511 @@
       "es": "Web FSUPV",
       "en": "FSUPV website"
     },
-    "context": {
+    "category": {
       "es": "Desarrollo full stack · Formula Student UPV",
       "en": "Full stack development · Formula Student UPV"
     },
+    "context": {
+      "es": "Web oficial del equipo de Formula Student de la Universitat Politècnica de València",
+      "en": "Official website of the Universitat Politècnica de València Formula Student team"
+    },
     "role": {
-      "es": "Desarrollador web freelance · full stack",
-      "en": "Freelance web developer · full stack"
+      "es": "Desarrollador web freelance · full stack (único desarrollador: análisis, diseño, desarrollo, despliegue y documentación)",
+      "en": "Freelance web developer · full stack (sole developer: analysis, design, development, deployment and documentation)"
     },
     "period": {
-      "es": "Proyecto actual",
-      "en": "Ongoing"
+      "es": "Sep. 2026 – Nov. 2026 · mantenimiento en curso",
+      "en": "Sep. 2026 – Nov. 2026 · ongoing maintenance"
     },
     "summary": {
-      "es": "Desarrollo y mejora de la aplicación web completa del equipo de Formula Student de la Universitat Politècnica de València.",
-      "en": "Development and improvement of the full web application of the Universitat Politècnica de València Formula Student team."
+      "es": "Rediseño y desarrollo completo de la web del equipo de Formula Student de la UPV: de una web estática mantenida a mano a una plataforma en Angular, con API en PHP y panel de administración propio.",
+      "en": "Complete redesign and rebuild of the UPV Formula Student team website: from a hand-maintained static site to an Angular platform with a PHP API and its own admin panel."
     },
     "description": {
       "es": [
-        "Actualización completa de la página web del equipo de Formula Student de la Universitat Politècnica de València, abarcando frontend, backend e integración de funcionalidades.",
-        "Como desarrollador freelance del equipo, soy responsable del mantenimiento y la evolución futura de la plataforma."
+        "El equipo tenía una web en HTML estático, mantenida a mano desde hacía años, en la que cualquier cambio de contenido pasaba por tocar código y subirlo por FTP.",
+        "Me encargaron rehacerla entera: análisis de la web existente, rediseño a partir de su brandbook, contenido en base de datos y una herramienta para que el propio equipo la mantenga.",
+        "Es un encargo real, con requisitos fijados en reunión con la dirección del equipo, entregas sobre su hosting de la UPV y un equipo que la usa a diario."
       ],
       "en": [
-        "Complete overhaul of the Universitat Politècnica de València Formula Student team's website, covering frontend, backend and feature integration.",
-        "As the team's freelance developer, I'm responsible for the maintenance and future development of the platform."
+        "The team had a static HTML website, maintained by hand for years, where any content change meant editing code and uploading it over FTP.",
+        "I was commissioned to rebuild it from scratch: an analysis of the existing site, a redesign based on the team’s brandbook, content in a database and a tool so the team can maintain the site themselves.",
+        "It is a real commission, with requirements agreed in meetings with the team’s management, deliveries on their UPV hosting and a team that uses it every day."
+      ]
+    },
+    "startingPoint": {
+      "intro": {
+        "es": "Antes de proponer nada audité el código de la web antigua. Estos son los problemas que encontré y cómo los resolví en la nueva.",
+        "en": "Before proposing anything, I audited the old site’s code. These are the problems I found and how I solved them in the new one."
+      },
+      "findings": {
+        "es": [
+          {
+            "title": "Sin plantillas",
+            "problem": "38 ficheros HTML escritos a mano, con la cabecera y el pie copiados en cada uno: cambiar un enlace del menú obligaba a tocar los 38.",
+            "solution": "Componentes reutilizables en Angular."
+          },
+          {
+            "title": "Sin base de datos",
+            "problem": "Publicar una noticia o una temporada era copiar un HTML, editarlo y subirlo por FTP.",
+            "solution": "Contenido en BBDD y panel de administración."
+          },
+          {
+            "title": "Imágenes sin optimizar",
+            "problem": "Unos 415 MB, con retratos de 18 MB y fotos de 24 MB mostrados a unos cientos de píxeles.",
+            "solution": "Variantes WebP responsive generadas en el build."
+          },
+          {
+            "title": "Dependencias por CDN",
+            "problem": "jQuery, ScrollReveal sin versión fijada, Font Awesome y Google Fonts: si caía un CDN, la web se degradaba.",
+            "solution": "Todo alojado en local."
+          },
+          {
+            "title": "HTML con errores",
+            "problem": "Etiquetas sin cerrar, enlaces con barras invertidas que solo funcionaban por casualidad, imágenes rotas y lang=\"en\" en páginas en español.",
+            "solution": "Marcado revisado, accesible y bilingüe de verdad."
+          },
+          {
+            "title": "Un formulario que no enviaba",
+            "problem": "El formulario de contacto decía «enviado», pero no enviaba nada.",
+            "solution": "Formularios que llegan a un buzón interno del panel."
+          },
+          {
+            "title": "Código duplicado y restos",
+            "problem": "Dos scripts casi idénticos, carpetas vacías, redirecciones con el dominio escrito a mano y una cuenta atrás caducada desde 2022."
+          },
+          {
+            "title": "Despliegue manual",
+            "problem": "Cada cambio se publicaba subiendo ficheros sueltos.",
+            "solution": "Despliegue automático."
+          }
+        ],
+        "en": [
+          {
+            "title": "No templates",
+            "problem": "38 hand-written HTML files, each with its own copy of the header and footer: changing one menu link meant editing all 38.",
+            "solution": "Reusable Angular components."
+          },
+          {
+            "title": "No database",
+            "problem": "Publishing a news post or a season meant copying an HTML file, editing it and uploading it over FTP.",
+            "solution": "Content in a database and an admin panel."
+          },
+          {
+            "title": "Unoptimised images",
+            "problem": "Around 415 MB, with 18 MB portraits and 24 MB photos displayed at a few hundred pixels.",
+            "solution": "Responsive WebP variants generated at build time."
+          },
+          {
+            "title": "CDN dependencies",
+            "problem": "jQuery, an unpinned ScrollReveal, Font Awesome and Google Fonts: if a CDN went down, the site degraded.",
+            "solution": "Everything self-hosted."
+          },
+          {
+            "title": "Broken HTML",
+            "problem": "Unclosed tags, links with backslashes that only worked by accident, broken images and lang=\"en\" on Spanish pages.",
+            "solution": "Reviewed, accessible and truly bilingual markup."
+          },
+          {
+            "title": "A form that sent nothing",
+            "problem": "The contact form said “sent”, but nothing was ever sent.",
+            "solution": "Forms delivered to an internal inbox in the panel."
+          },
+          {
+            "title": "Duplicated code and leftovers",
+            "problem": "Two almost identical scripts, empty folders, redirects with a hard-coded domain and a countdown that had expired in 2022."
+          },
+          {
+            "title": "Manual deployment",
+            "problem": "Every change went live by uploading individual files.",
+            "solution": "Automatic deployment."
+          }
+        ]
+      },
+      "outro": {
+        "es": "Antes de rehacer nada documenté la web antigua entera (estructura, convenciones, cómo se mantenía y su deuda técnica) para no perder ningún contenido en la migración.",
+        "en": "Before rebuilding anything, I documented the whole old site (structure, conventions, how it was maintained and its technical debt) so that no content would be lost in the migration."
+      },
+      "images": [
+        {
+          "src": "images/projects/fsupv/antigua-portada.webp",
+          "alt": {
+            "es": "Portada de la web antigua: fondo negro, menú en blanco, el rótulo «FSUPV TEAM» en rojo y la silueta de un monoplaza dibujada con líneas blancas.",
+            "en": "Home page of the old site: black background, white menu, the “FSUPV TEAM” heading in red and the outline of a single-seater drawn in white lines."
+          },
+          "caption": {
+            "es": "Portada de la web antigua.",
+            "en": "Home page of the old site."
+          },
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "images/projects/fsupv/antigua-equipo-temporada.webp",
+          "alt": {
+            "es": "Página de la temporada 24/25 en la web antigua: sección «Dirección» sobre fondo blanco con tres retratos, uno de ellos roto.",
+            "en": "The 24/25 season page on the old site: “Dirección” (management) section on a white background with three portraits, one of them broken."
+          },
+          "caption": {
+            "es": "Temporada 24/25 en la web antigua: uno de los retratos no carga.",
+            "en": "The 24/25 season on the old site: one of the portraits does not load."
+          },
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    "comparisons": [
+      {
+        "src": "images/projects/fsupv/antes-despues-portada.webp",
+        "alt": {
+          "es": "Comparativa de la portada. Antes: fondo negro, el rótulo «FSUPV TEAM» en rojo y la silueta de un coche en líneas blancas. Después: foto en blanco y negro del FSUPV-12 en pista, el titular «FSUPV-12», el lema del equipo y los botones «Ver el coche» y «Conoce al equipo».",
+          "en": "Home page comparison. Before: black background, the “FSUPV TEAM” heading in red and a car outline in white lines. After: a black-and-white photo of the FSUPV-12 on track, the “FSUPV-12” headline, the team’s motto and the “Ver el coche” (see the car) and “Conoce al equipo” (meet the team) buttons."
+        },
+        "caption": {
+          "es": "Portada: la web antigua a la izquierda y la nueva a la derecha.",
+          "en": "Home page: the old site on the left and the new one on the right."
+        },
+        "width": 2560,
+        "height": 795,
+        "variants": [
+          720,
+          1280
+        ]
+      },
+      {
+        "src": "images/projects/fsupv/antes-despues-equipo.webp",
+        "alt": {
+          "es": "Comparativa de la plantilla del equipo. Antes: sección «Dirección» sobre fondo blanco, con retratos de distintos tamaños y uno roto. Después: fondo granate, títulos grandes en mayúsculas y retratos del mismo tamaño con nombre y cargo.",
+          "en": "Team page comparison. Before: “Dirección” (management) section on a white background, with portraits of different sizes and one broken. After: maroon background, large uppercase headings and same-size portraits with name and role."
+        },
+        "caption": {
+          "es": "Plantilla del equipo: en la web antigua, uno de los retratos de la dirección ni siquiera cargaba.",
+          "en": "Team page: on the old site, one of the management portraits did not even load."
+        },
+        "width": 2560,
+        "height": 795,
+        "variants": [
+          720,
+          1280
+        ]
+      },
+      {
+        "src": "images/projects/fsupv/antes-despues-portada-movil.webp",
+        "alt": {
+          "es": "Comparativa de la portada en móvil. Antes: pantalla negra con el rótulo, el lema «Get your engines started» y la silueta del coche. Después: la foto del coche en pista con el titular, el texto de presentación y dos botones a todo el ancho.",
+          "en": "Mobile home page comparison. Before: a black screen with the heading, the “Get your engines started” tagline and the car outline. After: the photo of the car on track with the headline, the introduction text and two full-width buttons."
+        },
+        "caption": {
+          "es": "Portada en móvil.",
+          "en": "Home page on mobile."
+        },
+        "credit": {
+          "author": "Diego Delso",
+          "url": "https://commons.wikimedia.org/wiki/File:Puerta_de_los_Serranos,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_86.JPG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": {
+            "es": "en blanco y negro",
+            "en": "in black and white"
+          }
+        },
+        "width": 1640,
+        "height": 1788,
+        "variants": [
+          720,
+          1100
+        ]
+      }
+    ],
+    "process": {
+      "es": [
+        {
+          "title": "Análisis y requisitos",
+          "text": "Reunión con la dirección para fijar qué necesitaban y auditoría completa de la web antigua (ver «El punto de partida»)."
+        },
+        {
+          "title": "Diseño",
+          "text": "Guía de estilos sacada del brandbook oficial del equipo (logotipo, paleta, tipografías, fotografía, interacción) y una dirección visual brutalista aplicada a toda la web. Las dudas de diseño las resolvía montando las variantes con un selector en la propia página, para que el equipo las comparara en vivo antes de decidir."
+        },
+        {
+          "title": "Arquitectura",
+          "text": "Tres piezas: web pública en Angular, API en PHP y base de datos MariaDB compartida con el panel. Cambios de la BBDD como scripts SQL numerados y versionados."
+        },
+        {
+          "title": "Desarrollo de la web",
+          "text": "Migración a componentes reutilizables, rutas de carga diferida, contenido dinámico desde la API, bilingüe ES/EN con cambio al instante, formularios de contacto, patrocinio y candidaturas, y redirecciones desde las direcciones antiguas."
+        },
+        {
+          "title": "Panel de administración",
+          "text": "Aplicación aparte con Laravel + Filament para gestionar todo el contenido sin tocar código (detalle más abajo)."
+        },
+        {
+          "title": "Calidad",
+          "text": "Rendimiento medido con Lighthouse sobre el build de producción, accesibilidad con teclado y gestión del foco, SEO y alta en Google Search Console."
+        },
+        {
+          "title": "Despliegue y puesta en marcha",
+          "text": "Publicación en el hosting de la UPV (Plesk), con una GitHub Action que compila al subir a la rama principal y deja el build listo en una rama de producción. Copia de seguridad y retirada de la web antigua, carga inicial de los datos y creación de las cuentas del equipo."
+        },
+        {
+          "title": "Documentación y traspaso",
+          "text": "Manuales del panel por rol (superadministradores, administradores y editores), guía de despliegue, mapa del código para quien lo herede y versionado semántico con historial de cambios."
+        }
+      ],
+      "en": [
+        {
+          "title": "Analysis and requirements",
+          "text": "A meeting with the team’s management to agree on what they needed, and a full audit of the old site (see “The starting point”)."
+        },
+        {
+          "title": "Design",
+          "text": "A style guide drawn from the team’s official brandbook (logo, palette, typefaces, photography, interaction) and a brutalist visual direction applied across the site. I settled design questions by building the variants with a switcher on the page itself, so the team could compare them live before deciding."
+        },
+        {
+          "title": "Architecture",
+          "text": "Three pieces: a public website in Angular, a PHP API and a MariaDB database shared with the panel. Database changes as numbered, versioned SQL scripts."
+        },
+        {
+          "title": "Website development",
+          "text": "Migration to reusable components, lazy-loaded routes, dynamic content from the API, ES/EN bilingual with instant switching, contact, sponsorship and application forms, and redirects from the old addresses."
+        },
+        {
+          "title": "Admin panel",
+          "text": "A separate Laravel + Filament application to manage all the content without touching code (details below)."
+        },
+        {
+          "title": "Quality",
+          "text": "Performance measured with Lighthouse on the production build, keyboard accessibility and focus management, SEO and registration in Google Search Console."
+        },
+        {
+          "title": "Deployment and launch",
+          "text": "Published on the UPV hosting (Plesk), with a GitHub Action that builds on every push to the main branch and leaves the build ready in a production branch. Backup and retirement of the old site, initial data load and creation of the team’s accounts."
+        },
+        {
+          "title": "Documentation and handover",
+          "text": "Panel manuals for each role (super admins, admins and editors), a deployment guide, a code map for whoever takes it over, and semantic versioning with a changelog."
+        }
       ]
     },
     "features": {
       "es": [
-        "Trabajo en frontend, backend e integración de las distintas funcionalidades de la plataforma.",
-        "Mantenimiento y evolución continua del sitio."
+        "Migración completa de una web estática a Angular, con componentes reutilizables y rutas de carga diferida.",
+        "Rediseño de toda la web a partir del brandbook oficial del equipo.",
+        "Contenido en BBDD (noticias, eventos, equipo por temporadas, partners, prototipos, palmarés, fotos e iconos) servido por una API en PHP.",
+        "Bilingüe español/inglés, con comprobación automática de que no falta ninguna traducción.",
+        "Rendimiento: variantes WebP responsive de cada foto (480 a 1920 px) generadas en el build, fuentes e iconos alojados en local y portada pintada antes de que arranque Angular.",
+        "Accesibilidad: navegación completa con teclado, foco gestionado en menús y formularios.",
+        "Panel de administración propio con roles y permisos (ver abajo).",
+        "Despliegue continuo con GitHub Actions sobre el hosting de la UPV.",
+        "Documentación técnica y manuales de usuario para el equipo."
       ],
       "en": [
-        "Work across frontend, backend and the integration of the platform's features.",
-        "Ongoing maintenance and evolution of the site."
+        "Full migration from a static site to Angular, with reusable components and lazy-loaded routes.",
+        "Redesign of the whole site based on the team’s official brandbook.",
+        "Content in a database (news, events, team by season, partners, prototypes, achievements, photos and icons) served by a PHP API.",
+        "Spanish/English bilingual, with an automatic check that no translation is missing.",
+        "Performance: responsive WebP variants of every photo (480 to 1920 px) generated at build time, self-hosted fonts and icons, and a home page painted before Angular starts.",
+        "Accessibility: full keyboard navigation, with focus managed in menus and forms.",
+        "Custom admin panel with roles and permissions (see below).",
+        "Continuous deployment with GitHub Actions to the UPV hosting.",
+        "Technical documentation and user manuals for the team."
       ]
     },
-    "techs": [],
-    "gallery": [],
-    "links": []
+    "deepDive": {
+      "title": {
+        "es": "Panel de administración",
+        "en": "Admin panel"
+      },
+      "notice": {
+        "es": "Por privacidad del equipo, el panel es de uso interno y no puedo mostrar capturas ni su acceso. Lo describo a nivel técnico.",
+        "en": "For the team’s privacy, the panel is for internal use only and I cannot show screenshots of it or how to access it. I describe it at a technical level."
+      },
+      "items": {
+        "es": [
+          "Aplicación independiente con Laravel 13 + Filament 4, sobre la misma base de datos que la web: lo que se publica se ve al recargar.",
+          "Tres roles (superadministrador, administrador y editor) y permisos extra asignables, sección a sección, a cada editor.",
+          "Editor de noticias tipo Word: importa documentos Word, PDF y Markdown, exporta a Word, admite borradores y publicación programada, y limpia el HTML con una lista blanca.",
+          "Gestión del equipo por temporadas: copiar la plantilla de un año al siguiente y ordenar arrastrando.",
+          "Fichas de prototipos montadas con bloques arrastrables (texto, imágenes, logos), con vista previa y duplicado.",
+          "Biblioteca de imágenes, con conversión automática a WebP, y cambio de cualquier foto o icono fijo de la web desde el panel.",
+          "Partners por niveles, con validación de los SVG subidos y tamaño del logo ajustable con vista previa.",
+          "Buzón interno para los formularios de la web (candidaturas, empresas) y para las solicitudes de contraseña, sin depender de correo.",
+          "Seguridad: límite de intentos de acceso, sesiones que se cierran al dar de baja una cuenta y registro de actividad."
+        ],
+        "en": [
+          "A standalone Laravel 13 + Filament 4 application on the same database as the website: whatever is published shows up on reload.",
+          "Three roles (super admin, admin and editor), plus extra permissions that can be granted to each editor section by section.",
+          "Word-style news editor: imports Word, PDF and Markdown documents, exports to Word, supports drafts and scheduled publishing, and cleans the HTML with an allowlist.",
+          "Team management by season: copy one year’s line-up to the next and reorder by dragging.",
+          "Prototype pages built from draggable blocks (text, images, logos), with preview and duplication.",
+          "Image library with automatic WebP conversion, plus the option to replace any fixed photo or icon on the website from the panel.",
+          "Tiered partners, with validation of uploaded SVGs and an adjustable logo size with preview.",
+          "Internal inbox for the website’s forms (applications, companies) and for password requests, without relying on email.",
+          "Security: login attempt limits, sessions closed when an account is removed, and an activity log."
+        ]
+      },
+      "diagram": {
+        "src": {
+          "es": "images/projects/fsupv/arquitectura.svg",
+          "en": "images/projects/fsupv/arquitectura-en.svg"
+        },
+        "alt": {
+          "es": "Diagrama de arquitectura. El visitante entra en la web pública en Angular, que pide los datos a una API en PHP, y la API los lee de una base de datos MariaDB. El equipo gestiona el contenido desde un panel en Laravel y Filament que trabaja sobre esa misma base de datos. Todo está en el hosting de la UPV (Plesk). Para desplegar, GitHub Actions compila el código al subirlo a la rama principal y deja el build en una rama de producción, que se publica en Plesk.",
+          "en": "Architecture diagram. Visitors reach the public Angular website, which requests data from a PHP API, and the API reads it from a MariaDB database. The team manages the content from a Laravel and Filament panel that works on that same database. Everything runs on the UPV hosting (Plesk). To deploy, GitHub Actions builds the code on every push to the main branch and leaves the build in a production branch, which is published on Plesk."
+        },
+        "caption": {
+          "es": "Arquitectura: web pública, API y panel sobre la misma base de datos en el hosting de la UPV, con despliegue continuo desde GitHub Actions.",
+          "en": "Architecture: public website, API and admin panel on the same database on the UPV hosting, with continuous deployment from GitHub Actions."
+        },
+        "width": 1200,
+        "height": 640
+      }
+    },
+    "techs": [
+      "Angular",
+      "TypeScript",
+      "SCSS",
+      "PHP 8.3",
+      "MariaDB",
+      "Laravel 13",
+      "Filament 4",
+      "GitHub Actions",
+      "Plesk"
+    ],
+    "cardTechs": [
+      "Angular",
+      "TypeScript",
+      "PHP",
+      "Laravel",
+      "MySQL"
+    ],
+    "cover": {
+      "src": "images/projects/fsupv/portada.webp",
+      "alt": {
+        "es": "Portada de la web nueva del FSUPV Team: foto en blanco y negro del monoplaza FSUPV-12 en pista, con el titular «FSUPV-12», el lema del equipo y los botones «Ver el coche» y «Conoce al equipo».",
+        "en": "Home page of the new FSUPV Team website: a black-and-white photo of the FSUPV-12 single-seater on track, with the “FSUPV-12” headline, the team’s motto and the “Ver el coche” (see the car) and “Conoce al equipo” (meet the team) buttons."
+      },
+      "position": "0% 50%",
+      "width": 1920,
+      "height": 1080
+    },
+    "gallery": [
+      {
+        "src": "images/projects/fsupv/sobre-nosotros.webp",
+        "title": {
+          "es": "Sobre nosotros",
+          "en": "About us"
+        },
+        "alt": {
+          "es": "«Sobre nosotros» con el desplegable del menú abierto (Equipo, Departamentos, Prototipos, Competición y Driverless) sobre una foto de grupo del equipo.",
+          "en": "“About us” with the menu dropdown open (Team, Departments, Prototypes, Competition and Driverless) over a group photo of the team."
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/projects/fsupv/portada-movil.webp",
+        "title": {
+          "es": "Portada en móvil",
+          "en": "Home page on mobile"
+        },
+        "alt": {
+          "es": "Portada de la web nueva en un móvil: titular «FSUPV-12», lema, texto de presentación y dos botones a todo el ancho.",
+          "en": "Home page of the new website on a phone: “FSUPV-12” headline, motto, introduction text and two full-width buttons."
+        },
+        "width": 828,
+        "height": 1792,
+        "variants": [
+          480
+        ],
+        "device": "mobile",
+        "caption": {
+          "es": "Portada de la web nueva en móvil.",
+          "en": "Home page of the new website on mobile."
+        },
+        "credit": {
+          "author": "Diego Delso",
+          "url": "https://commons.wikimedia.org/wiki/File:Puerta_de_los_Serranos,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_86.JPG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": {
+            "es": "en blanco y negro",
+            "en": "in black and white"
+          }
+        }
+      },
+      {
+        "src": "images/projects/fsupv/plantilla-departamentos.webp",
+        "title": {
+          "es": "Departamentos de la temporada",
+          "en": "Departments of the season"
+        },
+        "alt": {
+          "es": "Resumen de la temporada: lista numerada de los siete departamentos con el número de personas de cada uno (40 en total).",
+          "en": "Season overview: numbered list of the seven departments with the headcount of each (40 people in total)."
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/projects/fsupv/plantilla-fichas.webp",
+        "title": {
+          "es": "Fichas del equipo",
+          "en": "Team cards"
+        },
+        "alt": {
+          "es": "Fichas del equipo: la sección «Dirección» sobre fondo granate, con tres retratos del mismo tamaño, nombre y cargo.",
+          "en": "Team cards: the “Dirección” (management) section on a maroon background, with three same-size portraits, name and role."
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/projects/fsupv/prototipo.webp",
+        "title": {
+          "es": "Prototipo FSUPV-12",
+          "en": "FSUPV-12 prototype"
+        },
+        "alt": {
+          "es": "Ficha del prototipo FSUPV-12: titular, temporada 24/25, botón «El equipo que lo hizo» y una foto del coche en pista.",
+          "en": "FSUPV-12 prototype page: headline, 24/25 season, a “The team that built it” button and a photo of the car on track."
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/projects/fsupv/noticia.webp",
+        "title": {
+          "es": "Noticia",
+          "en": "News post"
+        },
+        "alt": {
+          "es": "Una noticia abierta: fecha, título «SMC FSUPV Team 2025/2026» y una imagen con los logos del equipo y del patrocinador.",
+          "en": "An open news post: date, the “SMC FSUPV Team 2025/2026” title and an image with the team’s and the sponsor’s logos."
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/projects/fsupv/ingles.webp",
+        "title": {
+          "es": "Versión en inglés",
+          "en": "English version"
+        },
+        "alt": {
+          "es": "«About us», la página «Sobre nosotros» en inglés, con el menú traducido y la bandera británica en el selector de idioma.",
+          "en": "“About us” page in English, with the translated menu and the British flag in the language switcher."
+        },
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "url": "https://fsupv2017.webs.upv.es/"
+      }
+    ]
   }
 ]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif">
+<title>Arquitectura de la plataforma web del FSUPV Team</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6aa5ff"/></marker></defs>
+<rect width="1200" height="640" fill="#0b1120"/>
+<rect x="300" y="36" width="870" height="384" rx="18" fill="none" stroke="#3d5f96" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="328" y="70" font-size="13" font-weight="600" letter-spacing="1.5" fill="#6aa5ff">HOSTING DE LA UPV (PLESK)</text>
+<rect x="30" y="100" width="230" height="96" rx="12" fill="#162036" stroke="#2c3a55" stroke-width="1.5"/><text x="145.0" y="143" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Visitante</text><text x="145.0" y="169" text-anchor="middle" font-size="14.5" fill="#9aa6b9">navegador o móvil</text>
+<rect x="330" y="100" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="445.0" y="143" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Web pública</text><text x="445.0" y="169" text-anchor="middle" font-size="14.5" fill="#9aa6b9">Angular · TypeScript</text>
+<rect x="620" y="100" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="735.0" y="143" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">API</text><text x="735.0" y="169" text-anchor="middle" font-size="14.5" fill="#9aa6b9">PHP 8.3</text>
+<rect x="910" y="100" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="1025.0" y="143" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Base de datos</text><text x="1025.0" y="169" text-anchor="middle" font-size="14.5" fill="#9aa6b9">MariaDB</text>
+<rect x="885" y="290" width="280" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="1025.0" y="333" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Panel de administración</text><text x="1025.0" y="359" text-anchor="middle" font-size="14.5" fill="#9aa6b9">Laravel 13 · Filament 4</text>
+<rect x="30" y="290" width="230" height="96" rx="12" fill="#162036" stroke="#2c3a55" stroke-width="1.5"/><text x="145.0" y="333" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Equipo FSUPV</text><text x="145.0" y="359" text-anchor="middle" font-size="14.5" fill="#9aa6b9">roles y permisos</text>
+<line x1="262" y1="148" x2="326" y2="148" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<line x1="562" y1="148" x2="616" y2="148" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="589" y="136" text-anchor="middle" font-size="13.5" fill="#9aa6b9">JSON</text>
+<line x1="852" y1="148" x2="906" y2="148" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="879" y="136" text-anchor="middle" font-size="13.5" fill="#9aa6b9">SQL</text>
+<line x1="1025" y1="288" x2="1025" y2="200" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="1037" y="249" text-anchor="start" font-size="13.5" fill="#9aa6b9">misma BBDD</text>
+<line x1="262" y1="338" x2="881" y2="338" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="572" y="326" text-anchor="middle" font-size="13.5" fill="#9aa6b9">gestiona el contenido sin tocar código</text>
+<text x="30" y="474" font-size="13" font-weight="600" letter-spacing="1.5" fill="#6aa5ff">DESPLIEGUE CONTINUO</text>
+<rect x="30" y="500" width="230" height="96" rx="12" fill="#162036" stroke="#2c3a55" stroke-width="1.5"/><text x="145.0" y="543" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Repositorio</text><text x="145.0" y="569" text-anchor="middle" font-size="14.5" fill="#9aa6b9">push a la rama principal</text>
+<rect x="330" y="500" width="230" height="96" rx="12" fill="#162036" stroke="#2c3a55" stroke-width="1.5"/><text x="445.0" y="543" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">GitHub Actions</text><text x="445.0" y="569" text-anchor="middle" font-size="14.5" fill="#9aa6b9">compila el build</text>
+<rect x="620" y="500" width="230" height="96" rx="12" fill="#162036" stroke="#2c3a55" stroke-width="1.5"/><text x="735.0" y="543" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Rama de producción</text><text x="735.0" y="569" text-anchor="middle" font-size="14.5" fill="#9aa6b9">build listo</text>
+<line x1="262" y1="548" x2="326" y2="548" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<line x1="562" y1="548" x2="616" y2="548" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<line x1="735" y1="498" x2="735" y2="424" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="747" y="466" text-anchor="start" font-size="13.5" fill="#9aa6b9">se publica en Plesk</text>
+</svg>

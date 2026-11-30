@@ -4,28 +4,30 @@
     @if (p.cover) {
       <img
         [src]="p.cover.src"
-        [attr.srcset]="srcset(p.cover.src)"
+        [attr.srcset]="srcset(p.cover)"
         sizes="(max-width: 820px) 92vw, 560px"
         alt=""
         loading="lazy"
-        width="1440"
-        height="900"
+        [attr.width]="p.cover.width ?? 1440"
+        [attr.height]="p.cover.height ?? 900"
+        [style.object-position]="p.cover.position"
       />
     } @else {
       <span class="cover-placeholder featured-placeholder">{{ i18n.localize(p.shortTitle) }}</span>
     }
   </a>
   <div class="featured-body">
-    <p class="featured-meta">{{ i18n.localize(p.context) }} &middot; {{ i18n.localize(p.period) }}</p>
+    <p class="featured-meta">{{ i18n.localize(p.category ?? p.context) }} &middot; {{ i18n.localize(p.period) }}</p>
     @if (headingLevel() === 2) {
       <h2 class="row-title"><a [routerLink]="['/proyectos', p.slug]">{{ i18n.localize(p.title) }}</a></h2>
     } @else {
       <h3 class="row-title"><a [routerLink]="['/proyectos', p.slug]">{{ i18n.localize(p.title) }}</a></h3>
     }
     <p class="muted">{{ i18n.localize(p.summary) }}</p>
-    @if (p.techs.length) {
+    @let tags = p.cardTechs ?? p.techs.slice(0, 5);
+    @if (tags.length) {
       <ul class="tag-list">
-        @for (tech of p.techs.slice(0, 5); track tech) {
+        @for (tech of tags; track tech) {
           <li class="tag"><app-tech-icon class="tag-icon" [name]="tech" />{{ tech }}</li>
         }
       </ul>

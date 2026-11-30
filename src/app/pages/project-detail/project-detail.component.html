@@ -10,7 +10,7 @@
     </nav>
 
     <header class="detail-header">
-      <p class="eyebrow">{{ i18n.localize(p.context) }}</p>
+      <p class="eyebrow">{{ i18n.localize(p.category ?? p.context) }}</p>
       <h1>{{ i18n.localize(p.title) }}</h1>
       <p class="lead">{{ i18n.localize(p.summary) }}</p>
       @if (p.links.length) {
@@ -66,12 +66,12 @@
         <button type="button" class="image-button" (click)="openImage(p.cover)">
           <img
             [src]="p.cover.src"
-            [attr.srcset]="srcset(p.cover.src)"
+            [attr.srcset]="srcset(p.cover)"
             sizes="(max-width: 1120px) 94vw, 1072px"
             [alt]="i18n.localize(p.cover.alt)"
             fetchpriority="high"
-            width="1440"
-            height="900"
+            [attr.width]="p.cover.width ?? 1440"
+            [attr.height]="p.cover.height ?? 900"
           />
           <span class="sr-only">{{ t.projects.detail.enlarge }} {{ i18n.localize(p.cover.alt) }}</span>
         </button>
@@ -82,6 +82,10 @@
       </div>
     }
 
+    <!-- Las secciones de caso completo (punto de partida, antes/después, proceso
+         y panel) son opcionales: sin ellas, la página queda como siempre. -->
+    @let caseStudy = !!(p.startingPoint || p.comparisons || p.process || p.deepDive || p.results);
+
     <div class="detail-grid">
       <div class="detail-main">
         <section>
@@ -91,36 +95,184 @@
           }
         </section>
 
-        @if (i18n.localize(p.features).length) {
-          <section>
-            <h2>{{ t.projects.detail.features }}</h2>
-            <ul class="bullets">
-              @for (feature of i18n.localize(p.features); track $index) {
-                <li>{{ feature }}</li>
-              }
-            </ul>
-          </section>
+        @if (!caseStudy) {
+          <ng-container [ngTemplateOutlet]="featuresSection" />
         }
       </div>
 
     </div>
 
+    @if (p.startingPoint; as start) {
+      <section class="detail-block">
+        <div class="detail-text">
+          <h2>{{ t.projects.detail.startingPoint }}</h2>
+          <p>{{ i18n.localize(start.intro) }}</p>
+        </div>
+        <ul class="findings">
+          @for (finding of i18n.localize(start.findings); track $index) {
+            <li class="finding card">
+              <h3>{{ finding.title }}</h3>
+              <p>{{ finding.problem }}</p>
+              @if (finding.solution) {
+                <p class="finding-solution">
+                  <span class="finding-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="sr-only">{{ t.projects.detail.solution }}</span>
+                  {{ finding.solution }}
+                </p>
+              }
+            </li>
+          }
+        </ul>
+        @if (start.outro) {
+          <p class="detail-text detail-note">{{ i18n.localize(start.outro) }}</p>
+        }
+        @if (start.images?.length) {
+          <ul class="image-grid">
+            @for (image of start.images; track image.src) {
+              <li>
+                <ng-container [ngTemplateOutlet]="captionedImage" [ngTemplateOutletContext]="{ $implicit: image, sizes: '(max-width: 640px) 94vw, 528px' }" />
+              </li>
+            }
+          </ul>
+        }
+      </section>
+    }
+
+    @if (p.comparisons?.length) {
+      <section class="detail-block">
+        <h2>{{ p.comparisonsTitle ? i18n.localize(p.comparisonsTitle) : t.projects.detail.comparisons }}</h2>
+        <div class="comparisons">
+          @for (image of p.comparisons; track image.src) {
+            <div class="comparison" [class.comparison-tall]="isTall(image)">
+              <ng-container [ngTemplateOutlet]="captionedImage" [ngTemplateOutletContext]="{ $implicit: image, sizes: isTall(image) ? '(max-width: 680px) 94vw, 620px' : '(max-width: 1120px) 94vw, 1072px' }" />
+            </div>
+          }
+        </div>
+      </section>
+    }
+
+    @if (p.process; as process) {
+      <section class="detail-block detail-text">
+        <h2>{{ t.projects.detail.process }}</h2>
+        <ol class="steps">
+          @for (step of i18n.localize(process); track $index) {
+            <li class="step">
+              <span class="step-number" aria-hidden="true">{{ $index + 1 }}</span>
+              <div>
+                <h3>
+                  {{ step.title }}
+                  @if (step.meta) {
+                    <span class="step-meta">{{ step.meta }}</span>
+                  }
+                </h3>
+                <p>{{ step.text }}</p>
+              </div>
+            </li>
+          }
+        </ol>
+      </section>
+    }
+
+    @if (caseStudy && i18n.localize(p.features).length) {
+      <div class="detail-grid detail-block">
+        <div class="detail-main">
+          <ng-container [ngTemplateOutlet]="featuresSection" />
+        </div>
+      </div>
+    }
+
+    @if (p.deepDive; as deep) {
+      <section class="detail-block">
+        <div class="detail-text">
+          <h2>{{ i18n.localize(deep.title) }}</h2>
+          @if (deep.notice) {
+            <p class="notice">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="5" y="11" width="14" height="10" rx="2" />
+                <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+              </svg>
+              <span>{{ i18n.localize(deep.notice) }}</span>
+            </p>
+          }
+          <ul class="bullets">
+            @for (item of i18n.localize(deep.items); track $index) {
+              <li>{{ item }}</li>
+            }
+          </ul>
+        </div>
+        @if (deep.diagram; as diagram) {
+          <figure class="diagram card">
+            <button type="button" class="image-button" (click)="openDiagram(diagram)">
+              <img
+                [src]="i18n.localize(diagram.src)"
+                [alt]="i18n.localize(diagram.alt)"
+                loading="lazy"
+                [attr.width]="diagram.width"
+                [attr.height]="diagram.height"
+              />
+              <span class="sr-only">{{ t.projects.detail.enlarge }} {{ i18n.localize(diagram.alt) }}</span>
+            </button>
+          </figure>
+        }
+      </section>
+    }
+
+    @if (p.results; as results) {
+      <section class="detail-block">
+        <div class="detail-text">
+          <h2>{{ t.projects.detail.results }}</h2>
+          @if (results.intro) {
+            <p>{{ i18n.localize(results.intro) }}</p>
+          }
+        </div>
+        <ul class="stats">
+          @for (stat of i18n.localize(results.stats); track $index) {
+            <li class="stat card">
+              <span class="stat-value">{{ stat.value }}</span>
+              <span class="stat-label">{{ stat.label }}</span>
+            </li>
+          }
+        </ul>
+        @if (results.notes; as notes) {
+          <ul class="bullets detail-text results-notes">
+            @for (note of i18n.localize(notes); track $index) {
+              <li>{{ note }}</li>
+            }
+          </ul>
+        }
+      </section>
+    }
+
     @if (p.gallery.length) {
-      <section class="detail-gallery">
+      <section class="detail-gallery" [class.detail-gallery-devices]="hasDevices(p.gallery)">
         <h2>{{ t.projects.detail.gallery }}</h2>
         <ul>
           @for (image of p.gallery; track image.src) {
-            <li>
+            <li [class.is-mobile]="image.device === 'mobile'">
               <button type="button" class="image-button" (click)="openImage(image)">
-                <img
-                  [src]="image.src"
-                  [attr.srcset]="srcset(image.src)"
-                  sizes="(max-width: 640px) 94vw, 528px"
-                  [alt]="i18n.localize(image.alt)"
-                  loading="lazy"
-                  width="1440"
-                  height="900"
-                />
+                @if (image.device === 'mobile') {
+                  <span class="device-frame" [style.aspect-ratio]="image.width + ' / ' + image.height">
+                    <img
+                      [src]="image.src"
+                      [attr.srcset]="srcset(image)"
+                      sizes="(max-width: 640px) 50vw, 280px"
+                      [alt]="i18n.localize(image.alt)"
+                      loading="lazy"
+                      [attr.width]="image.width"
+                      [attr.height]="image.height"
+                    />
+                  </span>
+                } @else {
+                  <img
+                    [src]="image.src"
+                    [attr.srcset]="srcset(image)"
+                    sizes="(max-width: 640px) 94vw, 528px"
+                    [alt]="i18n.localize(image.alt)"
+                    loading="lazy"
+                    [attr.width]="image.width ?? 1440"
+                    [attr.height]="image.height ?? 900"
+                  />
+                }
                 <span class="sr-only">{{ t.projects.detail.enlarge }} {{ i18n.localize(image.alt) }}</span>
               </button>
             </li>
@@ -140,16 +292,71 @@
     </nav>
   </article>
 
+  <ng-template #featuresSection>
+    <section>
+      <h2>{{ t.projects.detail.features }}</h2>
+      <ul class="bullets">
+        @for (feature of i18n.localize(p.features); track $index) {
+          <li>{{ feature }}</li>
+        }
+      </ul>
+    </section>
+  </ng-template>
+
+  <!-- Imagen ampliable con su pie visible (punto de partida y comparativas). -->
+  <ng-template #captionedImage let-image let-sizes="sizes">
+    <figure class="captioned">
+      <button type="button" class="image-button" (click)="openImage(image)">
+        <img
+          [src]="image.src"
+          [attr.srcset]="srcset(image)"
+          [attr.sizes]="sizes"
+          [alt]="i18n.localize(image.alt)"
+          loading="lazy"
+          [attr.width]="image.width ?? 1440"
+          [attr.height]="image.height ?? 900"
+        />
+        <span class="sr-only">{{ t.projects.detail.enlarge }} {{ i18n.localize(image.alt) }}</span>
+      </button>
+      @if (image.caption || image.credit) {
+        <figcaption>
+          @if (image.caption) {
+            {{ i18n.localize(image.caption) }}
+          }
+          @if (image.credit) {
+            <ng-container [ngTemplateOutlet]="photoCredit" [ngTemplateOutletContext]="{ $implicit: image.credit }" />
+          }
+        </figcaption>
+      }
+    </figure>
+  </ng-template>
+
+  <!-- Crédito de una foto ajena (autor, licencia y cambios), con sus enlaces. -->
+  <ng-template #photoCredit let-credit>
+    <span class="photo-credit">
+      {{ t.projects.detail.photoCredit }}
+      <a [href]="credit.url" target="_blank" rel="noopener">{{ credit.author }}<span class="sr-only">{{ t.a11y.opensNewTab }}</span></a>,
+      <a [href]="credit.licenseUrl" target="_blank" rel="noopener license">{{ credit.license }}<span class="sr-only">{{ t.a11y.opensNewTab }}</span></a>@if (credit.changes) {
+        ({{ i18n.localize(credit.changes) }})}.
+    </span>
+  </ng-template>
+
   <dialog
     #lightbox
     class="lightbox"
+    [class.lightbox-wide]="lightboxImage() && isWide(lightboxImage()!)"
     [attr.aria-label]="lightboxImage() ? i18n.localize(lightboxImage()!.alt) : null"
     (close)="onLightboxClosed()"
     (click)="onLightboxClick($event)"
   >
     @if (lightboxImage(); as image) {
       <img [src]="image.src" [alt]="i18n.localize(image.alt)" />
-      <p class="lightbox-caption">{{ i18n.localize(image.alt) }}</p>
+      <p class="lightbox-caption">
+        {{ i18n.localize(image.caption ?? image.alt) }}
+        @if (image.credit) {
+          <ng-container [ngTemplateOutlet]="photoCredit" [ngTemplateOutletContext]="{ $implicit: image.credit }" />
+        }
+      </p>
     }
     <button type="button" class="lightbox-close" (click)="closeImage()" [attr.aria-label]="t.projects.detail.close">
       <span aria-hidden="true">&times;</span>

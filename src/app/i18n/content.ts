@@ -101,13 +101,19 @@ export interface Content {
     featuredSubtitle: string;
     seeAll: string;
     viewProject: string;
-    links: { demo: string; repo: string };
+    links: { site: string; demo: string; repo: string };
     detail: {
       breadcrumb: string;
       home: string;
       back: string;
       about: string;
       features: string;
+      startingPoint: string;
+      solution: string;
+      photoCredit: string;
+      comparisons: string;
+      process: string;
+      results: string;
       technologies: string;
       gallery: string;
       enlarge: string;

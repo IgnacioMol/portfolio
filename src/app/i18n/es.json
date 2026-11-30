@@ -152,7 +152,7 @@
         "title": "Desarrollador Web Freelance",
         "org": "FSUPV Team · Formula Student UPV",
         "location": "Valencia",
-        "period": "Actualidad",
+        "period": "Sep. 2026 – Actualidad",
         "current": true,
         "highlights": [
           "Actualización completa de la página web del equipo de Formula Student de la Universitat Politècnica de València, abarcando frontend, backend e integración de funcionalidades.",
@@ -186,6 +186,7 @@
     "seeAll": "Ver todos los proyectos",
     "viewProject": "Ver proyecto",
     "links": {
+      "site": "Ver web",
       "demo": "Ver demo",
       "repo": "Repositorio en GitHub"
     },
@@ -195,6 +196,12 @@
       "back": "Volver a proyectos",
       "about": "Sobre el proyecto",
       "features": "Funcionalidades",
+      "startingPoint": "El punto de partida",
+      "solution": "Solución:",
+      "photoCredit": "Foto de fondo:",
+      "comparisons": "Antes / Después",
+      "process": "Proceso",
+      "results": "Resultados",
       "technologies": "Tecnologías",
       "gallery": "Galería",
       "enlarge": "Ampliar imagen:",

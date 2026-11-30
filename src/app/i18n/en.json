@@ -152,7 +152,7 @@
         "title": "Freelance Web Developer",
         "org": "FSUPV Team · Formula Student UPV",
         "location": "Valencia",
-        "period": "Present",
+        "period": "Sep. 2026 – Present",
         "current": true,
         "highlights": [
           "Complete overhaul of the Universitat Politècnica de València Formula Student team's website, covering frontend, backend and feature integration.",
@@ -186,6 +186,7 @@
     "seeAll": "See all projects",
     "viewProject": "View project",
     "links": {
+      "site": "Visit website",
       "demo": "Live demo",
       "repo": "GitHub repository"
     },
@@ -195,6 +196,12 @@
       "back": "Back to projects",
       "about": "About the project",
       "features": "Features",
+      "startingPoint": "The starting point",
+      "solution": "Solution:",
+      "photoCredit": "Background photo:",
+      "comparisons": "Before / After",
+      "process": "Process",
+      "results": "Results",
       "technologies": "Technologies",
       "gallery": "Gallery",
       "enlarge": "Enlarge image:",

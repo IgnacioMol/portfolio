@@ -134,10 +134,299 @@
 }
 
 
+// Secciones opcionales de caso completo: punto de partida, antes/después,
+// proceso y panel de administración. Mismos tamaños que «Sobre el proyecto».
 
+.detail-block {
+  margin-top: 3.5rem;
+}
 
+.detail-block h2 {
+  font-size: 1.35rem;
+  margin: 0 0 1rem;
+}
 
+.detail-text {
+  max-width: 760px;
+}
 
+.detail-text p,
+.detail-note {
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin: 0 0 1rem;
+}
+
+.detail-note {
+  margin: 1.5rem 0 0;
+}
+
+// Hallazgos del análisis (problema → solución)
+
+.findings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+@media (max-width: 700px) {
+  .findings {
+    grid-template-columns: 1fr;
+  }
+}
+
+.finding {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 1.35rem;
+}
+
+.finding h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.finding p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.finding .finding-solution {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.85rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.finding-arrow {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+// Imágenes con pie (punto de partida y comparativas)
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.captioned {
+  margin: 0;
+}
+
+.captioned .image-button {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.captioned .image-button:hover {
+  border-color: var(--border-strong);
+}
+
+.captioned img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.captioned figcaption {
+  margin-top: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+// Crédito de foto: en su propia línea, más discreto que el pie.
+.photo-credit {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--text-subtle);
+  font-size: 0.82rem;
+}
+
+.photo-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.photo-credit a:hover {
+  color: var(--accent);
+}
+
+.comparisons {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.comparison-tall {
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+}
+
+// Proceso: pasos numerados unidos por una línea
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+}
+
+.step:last-child {
+  padding-bottom: 0;
+}
+
+.step:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 2.5rem;
+  bottom: 0.25rem;
+  left: calc(1.125rem - 1px);
+  width: 2px;
+  background: var(--border);
+}
+
+.step-number {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.step h3 {
+  margin: 0.4rem 0 0.3rem;
+  font-size: 1rem;
+}
+
+.step p {
+  margin: 0;
+}
+
+.step-meta {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+// Resultados: cifras destacadas
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+@media (max-width: 860px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.1rem 1.25rem;
+}
+
+.stat-value {
+  color: var(--accent);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.results-notes {
+  margin-top: 1.5rem;
+}
+
+// Sección técnica (panel, arquitectura): aviso y diagrama
+
+.notice {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent-soft);
+}
+
+.detail-text .notice {
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.notice svg {
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.diagram {
+  margin: 2rem 0 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 
 .detail-gallery {
   margin-top: 3.5rem;
@@ -227,14 +516,39 @@
   backdrop-filter: blur(4px);
 }
 
+// Límites en unidades de la ventana (no en %) para que el diálogo se ajuste al
+// tamaño real de la imagen, también cuando la limita la altura (capturas de
+// móvil, diagramas en pantallas bajas), y la imagen quede centrada.
 .lightbox img {
   display: block;
-  max-width: 100%;
+  max-width: min(1200px, 94vw);
   max-height: calc(92vh - 4rem);
+  margin-inline: auto;
   border-radius: 14px 14px 0 0;
 }
 
+// En columna: si el pie ocupa varias líneas, la imagen cede altura (sin
+// deformarse) en lugar de que el pie se salga del diálogo. Ancho mínimo para
+// que el pie de las capturas estrechas (móvil) no quede en una columna.
+.lightbox[open] {
+  display: flex;
+  flex-direction: column;
+  min-width: min(26rem, 94vw);
+}
+
+.lightbox[open] img {
+  flex: 0 1 auto;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.lightbox[open] .lightbox-caption {
+  flex: none;
+}
+
+// El pie no ensancha el diálogo: se ajusta al ancho de la imagen.
 .lightbox-caption {
+  contain: inline-size;
   margin: 0;
   padding: 0.85rem 1rem;
   color: var(--text-muted);
@@ -259,6 +573,69 @@
 .lightbox-close:hover {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+// Galería con capturas de móvil: dos columnas y el móvil, en su marco,
+// ocupando dos filas.
+
+.detail-gallery-devices ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: dense;
+}
+
+.detail-gallery .is-mobile {
+  grid-row: span 2;
+}
+
+.is-mobile .image-button {
+  position: relative;
+  height: 100%;
+  min-height: 320px;
+  background: var(--surface-2);
+}
+
+// En absoluto, para que la altura de la captura no agrande las filas.
+.device-frame {
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: hidden;
+  border: 6px solid #0b0f19;
+  border-radius: 26px;
+  background: #0b0f19;
+  box-shadow: var(--shadow-lg);
+}
+
+.device-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 640px) {
+  .detail-gallery-devices ul {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-gallery .is-mobile {
+    grid-row: auto;
+  }
+
+  .is-mobile .image-button {
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+}
+
+// Comparativas lado a lado: el visor usa casi todo el ancho.
+.lightbox.lightbox-wide {
+  max-width: 98vw;
+}
+
+.lightbox.lightbox-wide img {
+  max-width: 98vw;
 }
 
 @media (prefers-reduced-motion: reduce) {

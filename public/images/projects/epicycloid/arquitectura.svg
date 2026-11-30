@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif">
+<title>Arquitectura de Epicycloid Generator</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6aa5ff"/></marker></defs>
+<rect width="1200" height="540" fill="#0b1120"/>
+<rect x="290" y="36" width="890" height="412" rx="18" fill="none" stroke="#3d5f96" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="318" y="70" font-size="13" font-weight="600" letter-spacing="1.5" fill="#6aa5ff">APLICACIÓN ANGULAR (SIN ZONE.JS)</text>
+<rect x="30" y="130" width="230" height="96" rx="12" fill="#162036" stroke="#2c3a55" stroke-width="1.5"/><text x="145.0" y="173" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Usuario</text><text x="145.0" y="199" text-anchor="middle" font-size="14.5" fill="#9aa6b9">ajusta y reproduce</text>
+<rect x="320" y="130" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="435.0" y="173" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Panel de control</text><text x="435.0" y="199" text-anchor="middle" font-size="14.5" fill="#9aa6b9">componente Controls</text>
+<rect x="615" y="130" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="730.0" y="173" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">PatternService</text><text x="730.0" y="199" text-anchor="middle" font-size="14.5" fill="#9aa6b9">única fuente de verdad</text>
+<rect x="910" y="130" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="1025.0" y="173" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Lienzo</text><text x="1025.0" y="199" text-anchor="middle" font-size="14.5" fill="#9aa6b9">p5.js · capa de estela</text>
+<rect x="615" y="320" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="730.0" y="363" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Exportar imagen</text><text x="730.0" y="389" text-anchor="middle" font-size="14.5" fill="#9aa6b9">PNG a 1×, 2× o 4×</text>
+<rect x="320" y="320" width="230" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="435.0" y="363" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">Patrón en JSON</text><text x="435.0" y="389" text-anchor="middle" font-size="14.5" fill="#9aa6b9">sesiones como datos</text>
+<rect x="910" y="320" width="240" height="96" rx="12" fill="#14213b" stroke="#3d5f96" stroke-width="1.5"/><text x="1030.0" y="363" text-anchor="middle" font-size="19" font-weight="650" fill="#e7ecf4">I18nService</text><text x="1030.0" y="389" text-anchor="middle" font-size="14.5" fill="#9aa6b9">5 idiomas al instante</text>
+<line x1="262" y1="178" x2="316" y2="178" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<line x1="552" y1="178" x2="611" y2="178" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="582" y="116" text-anchor="middle" font-size="13.5" fill="#9aa6b9">parámetros y órdenes</text>
+<line x1="847" y1="178" x2="906" y2="178" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="877" y="116" text-anchor="middle" font-size="13.5" fill="#9aa6b9">estado (RxJS)</text>
+<line x1="730" y1="228" x2="730" y2="316" stroke="#6aa5ff" stroke-width="2" marker-end="url(#head)"/>
+<text x="742" y="276" text-anchor="start" font-size="13.5" fill="#9aa6b9">historial de líneas</text>
+<line x1="435" y1="232" x2="435" y2="316" stroke="#6aa5ff" stroke-width="2" marker-start="url(#head)" marker-end="url(#head)"/>
+<text x="447" y="278" text-anchor="start" font-size="13.5" fill="#9aa6b9">importar / exportar</text>
+<text x="30" y="500" font-size="14.5" fill="#9aa6b9">Build estático publicado en Netlify</text>
+</svg>
