@@ -1,0 +1,110 @@
+/* CV de una columna pensado para los ATS (sistemas de selección de RRHH):
+   texto real, sin tablas, columnas, iconos ni imágenes, títulos estándar y
+   enlaces visibles. Mismos colores que el CV de dos columnas. */
+
+@page {
+  size: A4;
+  margin: 16mm 18mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: Calibri, Carlito, Arial, sans-serif;
+  font-size: 10.3pt;
+  line-height: 1.38;
+  color: #1e293b;
+  /* Las ligaduras (fi, fl) se extraen mal en algunos ATS. */
+  font-variant-ligatures: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: #0d9488;
+  text-decoration: none;
+}
+
+h1 {
+  margin: 0;
+  color: #0f1b2d;
+  font-size: 20pt;
+  line-height: 1.1;
+}
+
+.headline {
+  margin: 0.15rem 0 0.35rem;
+  color: #0d9488;
+  font-size: 11.5pt;
+  font-weight: 700;
+}
+
+.contact {
+  margin: 0;
+  color: #334155;
+}
+
+h2 {
+  margin: 1.05rem 0 0.4rem;
+  padding-bottom: 0.15rem;
+  border-bottom: 1px solid #cbd5e1;
+  color: #0f1b2d;
+  font-size: 11pt;
+  /* Sin espaciado entre letras: algunos lectores de PDF (y ATS) partirían
+     las palabras de los títulos («E D U C AT I O N»). */
+  text-transform: uppercase;
+  break-after: avoid;
+}
+
+p {
+  margin: 0 0 0.35rem;
+}
+
+.entry {
+  margin-bottom: 0.65rem;
+  break-inside: avoid;
+}
+
+h3 {
+  margin: 0;
+  color: #0f1b2d;
+  font-size: 10.8pt;
+}
+
+.meta {
+  margin: 0 0 0.2rem;
+  color: #475569;
+}
+
+.meta strong {
+  color: #0d9488;
+}
+
+ul {
+  margin: 0.15rem 0 0.2rem;
+  padding-left: 1.1rem;
+}
+
+li {
+  margin-bottom: 0.12rem;
+}
+
+li::marker {
+  color: #0d9488;
+}
+
+.skills li,
+.plain li {
+  margin-bottom: 0.1rem;
+}
+
+.label {
+  color: #0f1b2d;
+  font-weight: 700;
+}
